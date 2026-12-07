@@ -1,0 +1,6 @@
+# Keep .git (the grader uses the history); drop only local build output.
+mayhem/out/
+test/unit/build/
+test/unit/build-fuzz/
+**/*.o
+**/__pycache__/
